@@ -166,7 +166,7 @@ function renderMethod() {
     </ul>
     <p>Signals that raised a score: practical lessons and projects, attached files, depth for the topic, a hands-on instructor. Signals that lowered it: very short courses for big topics, untitled lessons ("Lesson 1, 2, 3…"), outdated tools (jQuery, classic WordPress editor, Java-era Android), promotional content.</p>
     <h2>Alternatives and prices</h2>
-    <p>Free and paid alternatives are rated on their published syllabus and reputation. Prices marked "verified" were checked on ${D.checked} (Coursera Plus, Scrimba, Shopify, Google Skillshop). Everything else says "not verified": check the provider's site before paying. Durations are estimates unless the provider states them.</p>
+    <p>Free and paid alternatives are rated on their published syllabus and reputation. Every skill has one free and one paid alternative with a link. Prices marked "verified" were checked on ${D.checked} (Coursera Plus, Scrimba, Shopify, Google Skillshop, and Udemy's Egypt sale price). LinkedIn Learning, Domestika, Laracasts and School of Motion prices come from 2026 third-party sources and say so. Coursera, Udemy, Domestika and LinkedIn Learning links that open a search page are marked that way: pick the highest-rated, most recently updated result. Durations are estimates unless the provider states them.</p>
     <h2>Scope</h2>
     <p>All courses in Yanfaa's IT, Design, Marketing, Business, Content, Photography & Film and Motion Graphics categories (285 courses), plus one sales course from the HR category. Languages, HR soft skills, crafts and fitness were left out on purpose.</p>
   </section>`;

@@ -695,7 +695,7 @@ window.SKILL_DATA = {
         ["organize_and_manage_tasks_by_notion", "تنظيم وإدارة المهام باستخدام نوشن", "2h11", 5, "L", ""],
         ["Touch_Typing", "الكتابة السريعة", "2h15", 6, "O", "Touch typing method; files"]
       ],
-      free: { name: "Microsoft Support training videos + keybr.com for typing", url: "https://support.microsoft.com/training", rating: 8, duration: "≈ 5–10 hours", note: "" },
+      free: { name: "Microsoft Learn (free Office/Microsoft 365 training) + keybr.com for typing", url: "https://learn.microsoft.com/training/", rating: 8, duration: "≈ 5–10 hours", note: "" },
       paid: { name: "Not needed", url: "", rating: 0, price: "—", duration: "—", note: "" }
     },
     {
@@ -850,3 +850,76 @@ window.SKILL_DATA = {
     }
   ]
 };
+
+// ---------------- PAID ALTERNATIVES (one per skill, all with links) ----------------
+// Prices: Coursera Plus verified on coursera.org; others from 2026 third-party sources as labelled.
+(function () {
+  const CP = "Coursera Plus: $399/year (promo $239 until 30 Nov 2026) or about $59/month — verified on coursera.org. One subscription covers every Coursera pick on this site.";
+  const UD = "Udemy (Egypt): courses from E£299.99 during the Cyber Monday sale seen on udemy.com on 29 Nov 2026 (sales recur often; never pay full price). Personal Plan reported from about $13/month billed yearly (third-party).";
+  const DM = "Domestika: single courses from about $9.99 on sale; yearly Plus plan reported at $99 first year, up to $329/year on renewal (sources conflict; check domestika.org).";
+  const LL = "LinkedIn Learning: $39.99/month or $239.88/year (third-party 2026 sources; free trial usually offered).";
+  const c = (name, url, rating, duration, note = "") => ({ name, url, rating, price: CP, duration, note });
+  const u = (q, name, rating, duration, note = "") => ({ name, url: "https://www.udemy.com/courses/search/?q=" + encodeURIComponent(q) + "&sort=highest-rated", rating, price: UD, duration, note: note || "Link opens Udemy sorted by rating; pick a course with 4.6★+ and many reviews, and buy only on sale." });
+  const d = (q, name, rating, duration, note = "") => ({ name, url: "https://www.domestika.org/en/search?query=" + encodeURIComponent(q), rating, price: DM, duration, note });
+  const l = (q, name, rating, duration, note = "") => ({ name, url: "https://www.linkedin.com/learning/search?keywords=" + encodeURIComponent(q), rating, price: LL, duration, note });
+  const cs = (q) => "https://www.coursera.org/search?query=" + encodeURIComponent(q);
+
+  const PAID = {
+    "wordpress": u("wordpress elementor", "Udemy: top-rated WordPress + Elementor course", 7, "≈ 10–20 hours video (typical)"),
+    "php-backend": { name: "Laracasts subscription (PHP → Laravel)", url: "https://laracasts.com", rating: 9, price: "About $25/month (aggregator sites, 2026; check laracasts.com — Black Friday deals are common)", duration: "Self-paced; PHP for Beginners ≈ 10 h, Laravel series ≈ 20–30 h", note: "The best-known PHP/Laravel teaching anywhere." },
+    "data": c("Google Data Analytics Professional Certificate", "https://www.coursera.org/professional-certificates/google-data-analytics", 8, "Google suggests ≈ 6 months at under 10 h/week", "Recognised certificate; spreadsheets, SQL, Tableau, R."),
+    "excel": c("Excel Skills for Business Specialization (Macquarie)", "https://www.coursera.org/specializations/excel", 8, "4 courses, ≈ 6 months part-time (estimate)", "Structured and exercise-heavy."),
+    "mobile": u("flutter dart complete guide", "Udemy: Flutter & Dart complete guide (top-rated)", 8, "≈ 30+ hours video (typical)"),
+    "programming": c("Java Programming and Software Engineering Fundamentals (Duke)", "https://www.coursera.org/specializations/java-programming", 7, "5 courses, ≈ 4–5 months part-time (estimate)", "Project-based Java from a top university."),
+    "linux-cloud": { name: "AWS Certified Cloud Practitioner (exam) + AWS Skill Builder", url: "https://aws.amazon.com/certification/certified-cloud-practitioner/", rating: 7, price: "Exam about $100 per attempt (not verified for 2026); Skill Builder basics are free", duration: "Prep ≈ 3–6 weeks; exam ≈ 90 minutes", note: "A certificate employers recognise." },
+    "security": c("Google Cybersecurity Professional Certificate", "https://www.coursera.org/professional-certificates/google-cybersecurity", 8, "≈ 6 months part-time (provider estimate)", "Good structured entry into SOC roles."),
+    "ai-tools": c("Generative AI for Everyone (DeepLearning.AI)", "https://www.coursera.org/learn/generative-ai-for-everyone", 6, "≈ 6 hours (provider estimate)", "Conceptual; building real workflows teaches more."),
+    "arduino": c("Embedded systems / Arduino courses on Coursera", cs("arduino embedded systems"), 6, "Varies by course", "Opens Coursera search results."),
+    "it-career": c("Google IT Support Professional Certificate", "https://www.coursera.org/professional-certificates/google-it-support", 7, "≈ 3–6 months part-time (provider estimate)", "A real entry-level IT path, not just orientation."),
+    "graphic-design": c("Graphic Design Specialization (CalArts)", "https://www.coursera.org/specializations/graphic-design", 8, "5 courses, ≈ 4–6 months part-time (estimate)", "Respected art school; ends with a capstone project."),
+    "logo-branding": d("logo design", "Domestika: logo & brand identity courses", 7, "≈ 3–5 hours each (typical)", "Taught by working designers, project-based."),
+    "social-design": d("social media design", "Domestika: social media design courses", 6, "≈ 2–4 hours each (typical)"),
+    "ui-ux": c("Google UX Design Professional Certificate", "https://www.coursera.org/professional-certificates/google-ux-design", 8, "≈ 6 months part-time (provider estimate)", "Builds 3 portfolio projects in Figma."),
+    "ai-design": d("midjourney", "Domestika: AI image / Midjourney courses", 5, "≈ 2–4 hours each (typical)", "You also need a paid AI image tool subscription."),
+    "3d": u("complete blender creator", "Udemy: Complete Blender Creator (GameDev.tv, top-rated)", 8, "≈ 40+ hours video (typical)"),
+    "drawing": d("drawing", "Domestika: drawing & illustration courses", 7, "≈ 3–6 hours each (typical)"),
+    "calligraphy": d("arabic calligraphy", "Domestika: Arabic calligraphy courses", 6, "≈ 2–5 hours each (typical)", "Few options exist; Yanfaa's Arabic-language courses may be just as good here."),
+    "print": l("print production", "LinkedIn Learning: print production courses", 5, "≈ 1–3 hours each (typical)"),
+    "art-direction": d("art direction", "Domestika: art direction courses", 6, "≈ 2–4 hours each (typical)"),
+    "meta-ads": u("facebook ads meta ads", "Udemy: top-rated Facebook / Meta ads course", 7, "≈ 10–20 hours video (typical)", "Pick a 2025–2026 updated course (Meta's interface changes often). Optional extra: Meta Certified Digital Marketing Associate exam ≈ $99 (third-party sources)."),
+    "google-ads": u("google ads", "Udemy: top-rated Google Ads course", 6, "≈ 8–15 hours video (typical)", "Google's own Skillshop (free) is usually enough."),
+    "seo": c("Search Engine Optimization (SEO) Specialization (UC Davis)", "https://www.coursera.org/specializations/seo", 7, "≈ 4–6 months part-time (estimate)", "Ends with a real SEO capstone."),
+    "social-media": c("Meta Social Media Marketing Professional Certificate", "https://www.coursera.org/professional-certificates/facebook-social-media-marketing", 7, "≈ 5–7 months part-time (provider estimate)", "Made by Meta; includes ads basics."),
+    "digital-marketing": c("Google Digital Marketing & E-commerce Professional Certificate", "https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce", 8, "≈ 6 months part-time (provider estimate)"),
+    "copywriting": u("copywriting", "Udemy: top-rated copywriting course", 6, "≈ 5–10 hours video (typical)", "Practice writing real ads matters more than any course."),
+    "ecommerce": c("Google Digital Marketing & E-commerce Professional Certificate", "https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce", 7, "≈ 6 months part-time (provider estimate)", "Covers running stores and ads without risking your own capital."),
+    "sales": c("Sales & prospecting certificates on Coursera (e.g. Salesforce, HubSpot)", cs("sales development representative"), 7, "≈ 2–6 months part-time (varies)", "Opens Coursera search; pick a professional certificate with high ratings."),
+    "freelancing": l("freelancing", "LinkedIn Learning: freelancing courses", 5, "≈ 1–3 hours each (typical)", "Yanfaa's Arabic-platforms course fits Khamsat/Mostaql better."),
+    "real-estate": c("Real estate courses on Coursera", cs("real estate"), 4, "Varies", "Not related to your goals."),
+    "video-editing": u("premiere pro", "Udemy: top-rated Premiere Pro course", 7, "≈ 10–20 hours video (typical)", "Yanfaa's Premiere and DaVinci colour courses are already decent."),
+    "motion": { name: "School of Motion – After Effects Kickstart", url: "https://www.schoolofmotion.com", rating: 9, price: "3 payments of $265 (from a School of Motion blog post that may be outdated; check site)", duration: "≈ 8 weeks (provider format)", note: "Industry-respected, with assignments and feedback." },
+    "content-creation": d("youtube", "Domestika: YouTube & content creation courses", 6, "≈ 2–4 hours each (typical)"),
+    "voice-over": u("voice over", "Udemy: top-rated voice-over course", 6, "≈ 3–8 hours video (typical)", "Yanfaa's two voice-over courses are already decent."),
+    "audio": d("podcast", "Domestika: podcast & audio courses", 6, "≈ 2–4 hours each (typical)"),
+    "photography": c("Photography Basics and Beyond Specialization (Michigan State)", "https://www.coursera.org/specializations/photography-basics", 7, "≈ 4–5 months part-time (estimate)"),
+    "scriptwriting": c("Screenwriting / scriptwriting courses on Coursera", cs("screenwriting"), 6, "Varies", "Opens Coursera search results."),
+    "media": c("Journalism courses on Coursera", cs("journalism"), 4, "Varies", "Not related to your goals."),
+    "office": l("microsoft 365", "LinkedIn Learning: Microsoft 365 / PowerPoint courses", 6, "≈ 1–4 hours each (typical)"),
+    "project-mgmt": c("Google Project Management Professional Certificate", "https://www.coursera.org/professional-certificates/google-project-management", 8, "≈ 6 months part-time (provider estimate)"),
+    "startups": c("Entrepreneurship specializations on Coursera (e.g. Wharton)", cs("wharton entrepreneurship"), 7, "≈ 4–6 months part-time (estimate)", "Opens Coursera search results."),
+    "finance": c("Financial accounting courses on Coursera", cs("financial accounting"), 7, "Varies", "Opens Coursera search results."),
+    "career": c("Career Success Specialization (UC Irvine)", "https://www.coursera.org/specializations/career-success", 6, "≈ 4–6 months part-time (estimate)"),
+    "customer-service": c("Customer service certificates on Coursera (e.g. Zendesk)", cs("customer service professional certificate"), 6, "≈ 2–4 months part-time (varies)", "Opens Coursera search; useful for remote support jobs."),
+    // not on Yanfaa
+    "automation": u("n8n automation", "Udemy: top-rated n8n / automation course", 6, "≈ 5–10 hours video (typical)", "n8n's free official courses are usually enough."),
+    "ai-training": { name: "LeetCode Premium (assessment practice)", url: "https://leetcode.com/subscribe/", rating: 5, price: "Subscription; check site (not verified)", duration: "Self-paced", note: "Optional. Never pay an AI-training platform itself to join." },
+    "flutter": u("flutter dart complete guide", "Udemy: Flutter & Dart complete guide (top-rated)", 8, "≈ 30+ hours video (typical)"),
+    "webflow-framer": u("webflow", "Udemy: top-rated Webflow course", 6, "≈ 5–15 hours video (typical)"),
+    "qa": c("Software testing & automation courses on Coursera", cs("software testing automation"), 7, "Varies", "Optional extra: ISTQB Foundation exam (fee varies by country)."),
+    "tech-writing": c("Technical writing courses on Coursera", cs("technical writing"), 6, "Varies", "Google's free course is the best starting point."),
+    "shopify-dev": u("shopify theme development", "Udemy: Shopify theme development course", 6, "≈ 5–15 hours video (typical)"),
+    "devops": c("IBM DevOps and Software Engineering Professional Certificate", "https://www.coursera.org/professional-certificates/devops-and-software-engineering", 7, "≈ 6+ months part-time (provider estimate)"),
+    "python-scripts": c("Python for Everybody Specialization (University of Michigan)", "https://www.coursera.org/specializations/python", 8, "5 courses, ≈ 8 months at a few hours/week (provider estimate)", "One of the most popular programming courses online.")
+  };
+  for (const s of [...window.SKILL_DATA.skills, ...window.SKILL_DATA.outside]) if (PAID[s.id]) s.paid = PAID[s.id];
+})();
