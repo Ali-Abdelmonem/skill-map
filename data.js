@@ -80,7 +80,7 @@ window.SKILL_DATA = {
         ["Create_Dynamic_Dashboards_Using_Microsoft_Excel", "Create Dynamic Dashboards Using Microsoft Excel", "3h07", 6, "O", "KPI dashboard build"]
       ],
       free: { name: "Microsoft Learn: Power BI Data Analyst path + Kaggle Learn (Python, Pandas, SQL)", url: "https://learn.microsoft.com/training/powerplatform/power-bi", rating: 9, duration: "≈ 30–50 hours (estimate)", note: "Official and current; Kaggle gives hands-on notebooks." },
-      paid: { name: "Google Data Analytics Professional Certificate (Coursera)", url: "https://www.coursera.org", rating: 8, price: "Via Coursera Plus: $399/year (promo $239 until 30 Nov 2026) or about $59/month (verified on coursera.org)", duration: "Google suggests ≈ 6 months at under 10 h/week", note: "Recognised certificate; uses spreadsheets, SQL, Tableau, R." }
+      paid: { name: "Google Data Analytics Professional Certificate (Coursera)", url: "https://www.coursera.org", rating: 8, price: "Via Coursera Plus: $399/year or about $59/month (verified on coursera.org)", duration: "Google suggests ≈ 6 months at under 10 h/week", note: "Recognised certificate; uses spreadsheets, SQL, Tableau, R." }
     },
     {
       id: "excel", name: "Excel & VBA automation", cat: "Tech",
@@ -98,7 +98,7 @@ window.SKILL_DATA = {
         ["Excel_For_HR_personnel_function", "مايكروسوفت اكسل الخاص بشئون العاملين", "2h37", 5, "L", "HR-specific Excel"]
       ],
       free: { name: "Exceljet + Leila Gharani (YouTube)", url: "https://exceljet.net", rating: 9, duration: "≈ 10–20 hours (estimate)", note: "Exceljet's formula library is the best free reference." },
-      paid: { name: "Excel Skills for Business (Macquarie, Coursera)", url: "https://www.coursera.org", rating: 8, price: "Via Coursera Plus: $399/year (promo $239 until 30 Nov 2026) or about $59/month (verified)", duration: "4 courses, ≈ 6 months part-time (provider estimate, not verified)", note: "Structured, exercise-heavy." }
+      paid: { name: "Excel Skills for Business (Macquarie, Coursera)", url: "https://www.coursera.org", rating: 8, price: "Via Coursera Plus: $399/year or about $59/month (verified)", duration: "4 courses, ≈ 6 months part-time (provider estimate, not verified)", note: "Structured, exercise-heavy." }
     },
     {
       id: "mobile", name: "Mobile apps (Android/Kotlin, Flutter)", cat: "Tech",
@@ -161,7 +161,7 @@ window.SKILL_DATA = {
         ["Certified_Information_Systems_Auditor_CISA", "Certified Information Systems Auditor CISA", "3h04", 3, "O", "6 videos for a very large certificate"]
       ],
       free: { name: "TryHackMe free rooms (Pre-Security, Intro to Cyber)", url: "https://tryhackme.com", rating: 8, duration: "≈ 40 hours for the beginner paths (estimate)", note: "Hands-on labs in the browser." },
-      paid: { name: "Google Cybersecurity Professional Certificate (Coursera)", url: "https://www.coursera.org", rating: 8, price: "Via Coursera Plus: $399/year (promo $239 until 30 Nov 2026) or about $59/month (verified)", duration: "≈ 6 months part-time (provider estimate)", note: "Good structured entry point." }
+      paid: { name: "Google Cybersecurity Professional Certificate (Coursera)", url: "https://www.coursera.org", rating: 8, price: "Via Coursera Plus: $399/year or about $59/month (verified)", duration: "≈ 6 months part-time (provider estimate)", note: "Good structured entry point." }
     },
     {
       id: "ai-tools", name: "AI tools, prompting & automation", cat: "Tech",
@@ -178,7 +178,7 @@ window.SKILL_DATA = {
         ["AI_For_Teenagers_And_Parents", "AI For Teenagers And Parents", "0h55", 3, "O", "General awareness, not career"]
       ],
       free: { name: "Anthropic & OpenAI prompt engineering guides + n8n official courses", url: "https://docs.n8n.io/courses/", rating: 8, duration: "≈ 10–20 hours (estimate)", note: "Official and current." },
-      paid: { name: "Generative AI for Everyone (DeepLearning.AI, Coursera)", url: "https://www.coursera.org", rating: 6, price: "Via Coursera Plus: $399/year (promo $239 until 30 Nov 2026) or about $59/month (verified)", duration: "≈ 6 hours (provider estimate)", note: "Conceptual; you'll learn more by building." }
+      paid: { name: "Generative AI for Everyone (DeepLearning.AI, Coursera)", url: "https://www.coursera.org", rating: 6, price: "Via Coursera Plus: $399/year or about $59/month (verified)", duration: "≈ 6 hours (provider estimate)", note: "Conceptual; you'll learn more by building." }
     },
     {
       id: "arduino", name: "Electronics & Arduino", cat: "Tech",
@@ -277,7 +277,7 @@ window.SKILL_DATA = {
         ["Building_Your_AI_Design_System", "Building Your AI Design System", "5h38", 4, "O", "6 untitled lessons; unclear content"]
       ],
       free: { name: "Figma's official YouTube + Figma Learn", url: "https://help.figma.com/hc/en-us/categories/360002051613", rating: 8, duration: "≈ 15–30 hours (estimate)", note: "" },
-      paid: { name: "Google UX Design Professional Certificate (Coursera)", url: "https://www.coursera.org", rating: 8, price: "Via Coursera Plus: $399/year (promo $239 until 30 Nov 2026) or about $59/month (verified)", duration: "≈ 6 months part-time (provider estimate)", note: "Builds 3 portfolio projects." }
+      paid: { name: "Google UX Design Professional Certificate (Coursera)", url: "https://www.coursera.org", rating: 8, price: "Via Coursera Plus: $399/year or about $59/month (verified)", duration: "≈ 6 months part-time (provider estimate)", note: "Builds 3 portfolio projects." }
     },
     {
       id: "ai-design", name: "AI image tools (Midjourney etc.)", cat: "Design",
@@ -432,7 +432,7 @@ window.SKILL_DATA = {
         ["Digital_Strategy", "إستراتيجية التسويق الإلكتروني", "1h48", 5, "L", ""]
       ],
       free: { name: "HubSpot Academy Social Media Marketing (free certificate)", url: "https://academy.hubspot.com", rating: 8, duration: "≈ 5–8 hours (estimate)", note: "" },
-      paid: { name: "Meta Social Media Marketing Professional Certificate (Coursera)", url: "https://www.coursera.org", rating: 7, price: "Via Coursera Plus: $399/year (promo $239 until 30 Nov 2026) or about $59/month (verified)", duration: "≈ 5–7 months part-time (provider estimate)", note: "" }
+      paid: { name: "Meta Social Media Marketing Professional Certificate (Coursera)", url: "https://www.coursera.org", rating: 7, price: "Via Coursera Plus: $399/year or about $59/month (verified)", duration: "≈ 5–7 months part-time (provider estimate)", note: "" }
     },
     {
       id: "digital-marketing", name: "Digital marketing fundamentals & strategy", cat: "Marketing",
@@ -451,7 +451,7 @@ window.SKILL_DATA = {
         ["Product-life-cycle", "دورة حياة المنتج", "1h08", 4, "L", ""], ["Product_Management", "Product Management", "1h42", 4, "L", ""]
       ],
       free: { name: "HubSpot Academy Digital Marketing (free certificate)", url: "https://academy.hubspot.com", rating: 8, duration: "≈ 6–8 hours (estimate)", note: "" },
-      paid: { name: "Google Digital Marketing & E-commerce Professional Certificate (Coursera)", url: "https://www.coursera.org", rating: 8, price: "Via Coursera Plus: $399/year (promo $239 until 30 Nov 2026) or about $59/month (verified)", duration: "≈ 6 months part-time (provider estimate)", note: "" }
+      paid: { name: "Google Digital Marketing & E-commerce Professional Certificate (Coursera)", url: "https://www.coursera.org", rating: 8, price: "Via Coursera Plus: $399/year or about $59/month (verified)", duration: "≈ 6 months part-time (provider estimate)", note: "" }
     },
     {
       id: "copywriting", name: "Copywriting & content writing", cat: "Marketing",
@@ -710,7 +710,7 @@ window.SKILL_DATA = {
         ["Event_Success_Secrets", "Event Success Secrets", "1h38", 4, "L", ""]
       ],
       free: { name: "Atlassian Agile Coach", url: "https://www.atlassian.com/agile", rating: 7, duration: "≈ 5 hours", note: "" },
-      paid: { name: "Google Project Management Professional Certificate (Coursera)", url: "https://www.coursera.org", rating: 8, price: "Via Coursera Plus: $399/year (promo $239 until 30 Nov 2026) or about $59/month (verified)", duration: "≈ 6 months part-time (provider estimate)", note: "" }
+      paid: { name: "Google Project Management Professional Certificate (Coursera)", url: "https://www.coursera.org", rating: 8, price: "Via Coursera Plus: $399/year or about $59/month (verified)", duration: "≈ 6 months part-time (provider estimate)", note: "" }
     },
     {
       id: "startups", name: "Entrepreneurship & startups", cat: "Business",
@@ -774,6 +774,15 @@ window.SKILL_DATA = {
 
   // ---------------- NOT ON YANFAA ----------------
   outside: [
+    {
+      id: "odoo", name: "Odoo development (business software, Python)", overall: 8, demand: 7, pay: 8, ease: 4, speed: 4,
+      summary: "Customising the software companies use for sales, stock and accounting. Harder to start than web design, with fewer people competing for each job.",
+      requirements: ["Python and basic databases", "Some understanding of how sales, stock and invoices work", "Odoo's own developer documentation"],
+      pros: ["Odoo jobs checked on Mostaql on 6 Dec 2026 had about 15–36 offers, against 74–104 for simple websites", "Cairo companies advertise junior roles and internships"],
+      cons: ["Small market: 118 jobs on Upwork, and 7 of 10 sampled wanted experts", "Budgets varied a lot, from $50 to $2,500", "One junior opening in Cairo had 127 applicants"], extras: [],
+      free: { name: "Odoo official developer tutorials (Server framework 101)", url: "https://www.odoo.com/documentation/19.0/developer.html", rating: 8, duration: "Several weeks part-time (estimate)", note: "Official and practical. Learn Python basics first." },
+      paid: { name: "Udemy: top-rated Odoo development course", url: "https://www.udemy.com/courses/search/?q=odoo%20development&sort=highest-rated", rating: 6, price: "Varies by sale (not verified)", duration: "Varies by course", note: "Link opens a search. Check that the course covers a recent Odoo version." }
+    },
     {
       id: "react", name: "React & Next.js (modern front-end)", overall: 9, demand: 9, pay: 9, ease: 5, speed: 6,
       summary: "The most requested front-end stack in remote jobs. The natural next step after HTML/CSS/JS.",
@@ -854,8 +863,8 @@ window.SKILL_DATA = {
 // ---------------- PAID ALTERNATIVES (one per skill, all with links) ----------------
 // Prices: Coursera Plus verified on coursera.org; others from 2026 third-party sources as labelled.
 (function () {
-  const CP = "Coursera Plus: $399/year (promo $239 until 30 Nov 2026) or about $59/month — verified on coursera.org. One subscription covers every Coursera pick on this site.";
-  const UD = "Udemy (Egypt): courses from E£299.99 during the Cyber Monday sale seen on udemy.com on 29 Nov 2026 (sales recur often; never pay full price). Personal Plan reported from about $13/month billed yearly (third-party).";
+  const CP = "Coursera Plus: $399/year or about $59/month — verified on coursera.org. One subscription covers every Coursera pick on this site.";
+  const UD = "Udemy (Egypt): prices change often; a sale on 29 Nov 2026 started at E£299.99, so wait for a sale instead of paying full price. Personal Plan reported from about $13/month billed yearly (third-party).";
   const DM = "Domestika: single courses from about $9.99 on sale; yearly Plus plan reported at $99 first year, up to $329/year on renewal (sources conflict; check domestika.org).";
   const LL = "LinkedIn Learning: $39.99/month or $239.88/year (third-party 2026 sources; free trial usually offered).";
   const c = (name, url, rating, duration, note = "") => ({ name, url, rating, price: CP, duration, note });

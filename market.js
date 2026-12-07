@@ -1,0 +1,57 @@
+// Real job numbers, collected 2026-12-07.
+// jobs/levels: Upwork public pages (upwork.com/freelance-jobs/<slug>/): total listed, and entry/intermediate/expert among the ~10 sample jobs shown.
+// perHire: proposals per hire for the Upwork category, from UpHunt's study of 3.6M jobs (2021 to June 2026).
+// mostaql: from 524 open projects. new5 = posted in about the last 5 days, offers = median offers on projects at least a day old.
+// Projects were matched to skills by title keywords, so small counts are rough.
+window.SKILL_MARKET = {
+  checked: "2026-12-07",
+  skills: {
+  "web-frontend": {"slug":"website-development","jobs":2026,"levels":[1,4,5],"perHire":20,"mostaql":{"new5":11,"offers":89}},
+  "wordpress": {"slug":"wordpress","jobs":1804,"levels":[0,7,3],"perHire":20,"mostaql":{"new5":1,"offers":80}},
+  "php-backend": {"slug":"php","jobs":577,"levels":[1,5,4],"perHire":20},
+  "data": {"slug":"data-analysis","jobs":221,"levels":[1,8,1],"perHire":18,"mostaql":{"new5":2,"offers":86}},
+  "excel": {"slug":"microsoft-excel","jobs":295,"levels":[0,9,1],"perHire":18,"mostaql":{"new5":1,"offers":79}},
+  "mobile": {"slug":"mobile-app-development","jobs":873,"levels":[0,8,2],"perHire":20,"mostaql":{"new5":21,"offers":55}},
+  "programming": {"slug":"java","jobs":381,"levels":[0,4,6],"perHire":20},
+  "linux-cloud": {"slug":"linux","jobs":186,"levels":[0,6,4],"perHire":17},
+  "security": {"slug":"information-security","jobs":1145,"levels":[0,4,6],"perHire":17},
+  "ai-tools": {"slug":"artificial-intelligence","jobs":1484,"levels":[1,6,3],"perHire":18,"mostaql":{"new5":6,"offers":76}},
+  "arduino": {"slug":"arduino","jobs":209,"levels":[0,5,5],"perHire":13},
+  "graphic-design": {"slug":"graphic-design","jobs":3332,"levels":[1,6,3],"perHire":13},
+  "logo-branding": {"slug":"logo-design","jobs":1132,"levels":[0,7,3],"perHire":13,"mostaql":{"new5":9,"offers":58}},
+  "social-design": {"slug":"social-media-design","jobs":1692,"levels":[2,7,1],"perHire":13,"mostaql":{"new5":5,"offers":66.5}},
+  "ui-ux": {"slug":"user-experience-design","jobs":2627,"levels":[0,5,5],"perHire":13,"mostaql":{"new5":2,"offers":52}},
+  "ai-design": {"slug":"ai-generated-art","jobs":1496,"levels":[1,3,6],"perHire":13},
+  "3d": {"slug":"3d-modeling","jobs":2252,"levels":[0,5,5],"perHire":13,"mostaql":{"new5":4,"offers":7.5}},
+  "drawing": {"slug":"illustration","jobs":1297,"levels":[2,7,1],"perHire":13},
+  "calligraphy": {"slug":"calligraphy","jobs":16,"levels":[1,7,2],"perHire":13},
+  "print": {"slug":"print-design","jobs":1016,"levels":[1,6,3],"perHire":13},
+  "meta-ads": {"slug":"facebook-ads","jobs":1911,"levels":[1,6,3],"perHire":14,"mostaql":{"new5":14,"offers":16}},
+  "google-ads": {"slug":"google-ads","jobs":1914,"levels":[1,5,4],"perHire":14},
+  "seo": {"slug":"seo","jobs":1528,"levels":[0,7,3],"perHire":14,"mostaql":{"new5":4,"offers":25}},
+  "social-media": {"slug":"social-media-management","jobs":3160,"levels":[2,6,2],"perHire":14,"mostaql":{"new5":10,"offers":13}},
+  "copywriting": {"slug":"copywriting","jobs":506,"levels":[1,5,4],"perHire":18,"mostaql":{"new5":12,"offers":25}},
+  "sales": {"slug":"sales","jobs":5260,"levels":[2,6,2],"perHire":14,"mostaql":{"new5":11,"offers":17}},
+  "video-editing": {"slug":"video-editing","jobs":5940,"levels":[2,5,3],"perHire":13,"mostaql":{"new5":14,"offers":53}},
+  "motion": {"slug":"motion-graphics","jobs":1517,"levels":[1,2,7],"perHire":13,"mostaql":{"new5":6,"offers":36.5}},
+  "content-creation": {"slug":"content-creation","jobs":2809,"levels":[3,7,0],"perHire":14},
+  "voice-over": {"slug":"voice-over","jobs":2773,"levels":[6,3,1],"perHire":13,"mostaql":{"new5":6,"offers":25.5}},
+  "audio": {"slug":"audio-editing","jobs":607,"levels":[1,9,0],"perHire":13},
+  "photography": {"slug":"photo-editing","jobs":730,"levels":[0,6,4],"perHire":13},
+  "scriptwriting": {"slug":"scriptwriting","jobs":530,"levels":[0,7,3],"perHire":18},
+  "office": {"slug":"virtual-assistant","jobs":2085,"levels":[3,5,2],"perHire":22,"mostaql":{"new5":8,"offers":73.5}},
+  "finance": {"slug":"bookkeeping","jobs":1624,"levels":[0,8,2],"perHire":16,"mostaql":{"new5":12,"offers":55}},
+  "customer-service": {"slug":"customer-support","jobs":1992,"levels":[4,5,1],"perHire":21,"mostaql":{"new5":2,"offers":50.5}},
+  "odoo": {"slug":"odoo","jobs":118,"levels":[0,3,7],"perHire":20,"mostaql":{"new5":4,"offers":22.5}},
+  "react": {"slug":"react-js","jobs":1069,"levels":[0,4,6],"perHire":20},
+  "automation": {"slug":"automation","jobs":1214,"levels":[0,4,6],"perHire":20,"mostaql":{"new5":6,"offers":76}},
+  "ai-training": {"slug":"data-annotation","jobs":260,"levels":[4,4,2],"perHire":18},
+  "flutter": {"slug":"flutter","jobs":270,"levels":[0,7,3],"perHire":20},
+  "webflow-framer": {"slug":"webflow","jobs":163,"levels":[0,8,2],"perHire":20},
+  "qa": {"slug":"software-testing","jobs":810,"levels":[3,5,2],"perHire":20},
+  "tech-writing": {"slug":"translation","jobs":851,"levels":[2,3,5],"perHire":14},
+  "shopify-dev": {"slug":"shopify","jobs":1276,"levels":[1,8,1],"perHire":20,"mostaql":{"new5":9,"offers":50}},
+  "devops": {"slug":"devops","jobs":314,"levels":[0,4,6],"perHire":17},
+  "python-scripts": {"slug":"python","jobs":1441,"levels":[0,5,5],"perHire":20,"mostaql":{"new5":2,"offers":72}}
+  }
+};

@@ -4,5 +4,6 @@ Every Yanfaa career course (IT, Design, Marketing, Business, Content, Photo & Fi
 
 - Live site: https://ali-abdelmonem.github.io/skill-map/
 - Data: `data.js` (ratings, alternatives, prices with check dates)
+- Earning info: `income.js` (practice hours, ways to earn) and `market.js` (Upwork and Mostaql job numbers)
 - Research notes: `research/outlines.txt` (lesson outlines read from course pages)
 - Local preview: `node research/serve.js` then open http://localhost:5174
